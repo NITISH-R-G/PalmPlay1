@@ -4,11 +4,11 @@
       "dirs": [],
       "files": [
         "requirements.txt",
-        "gestures_spotify_colab.ipynb",
-        ".gitignore",
         "check_env.py",
-        "gesture_spotify_player.py",
-        "README.md"
+        "README.md",
+        ".gitignore",
+        "gestures_spotify_colab.ipynb",
+        "gesture_spotify_player.py"
       ]
     }
   },
@@ -22,14 +22,14 @@
     ],
     "node": [],
     "frameworks": [
-      "opencv-python",
       "mediapipe",
+      "opencv-python",
       "pygame"
     ],
     "env_vars": [
+      "SPOTIPY_CLIENT_ID",
       "SPOTIPY_CLIENT_SECRET",
-      "SPOTIPY_REDIRECT_URI",
-      "SPOTIPY_CLIENT_ID"
+      "SPOTIPY_REDIRECT_URI"
     ],
     "services": []
   },
@@ -39,12 +39,12 @@
     ],
     "gesture_spotify_player": [
       "os",
-      "collections",
-      "math",
-      "cv2",
-      "time",
       "argparse",
-      "numpy"
+      "numpy",
+      "math",
+      "collections",
+      "cv2",
+      "time"
     ]
   },
   "files_count": 6

@@ -7,25 +7,25 @@
 This repository is continuously analyzed, documented, and maintained by an automated AI agent and CI/CD pipelines. (AI summarization disabled: no API key).
 
 ## Technology Stack
-**Frameworks:** opencv-python, mediapipe, pygame
+**Frameworks:** mediapipe, opencv-python, pygame
 **Python Dependencies:** opencv-python, mediapipe, pycaw, pygame, numpy
 
 
 ## Repository Structure
 ```text
 ├── requirements.txt
-├── gestures_spotify_colab.ipynb
-├── .gitignore
 ├── check_env.py
-├── gesture_spotify_player.py
 ├── README.md
+├── .gitignore
+├── gestures_spotify_colab.ipynb
+├── gesture_spotify_player.py
 ```
 
 ## Environment Variables
 The following environment variables were detected in the codebase:
+- `SPOTIPY_CLIENT_ID`
 - `SPOTIPY_CLIENT_SECRET`
 - `SPOTIPY_REDIRECT_URI`
-- `SPOTIPY_CLIENT_ID`
 
 
 ## Setup Instructions
@@ -45,15 +45,15 @@ graph TD
         click gesture_spotify_player_py href "https://github.com/NITISH-R-G/PalmPlay1/blob/main/gesture_spotify_player.py" "View source code"
     end
     subgraph Frameworks
-        fw_opencv_python[opencv-python]
         fw_mediapipe[mediapipe]
+        fw_opencv_python[opencv-python]
         fw_pygame[pygame]
     end
-    check_env_py -.-> fw_opencv_python
     check_env_py -.-> fw_mediapipe
+    check_env_py -.-> fw_opencv_python
     check_env_py -.-> fw_pygame
-    gesture_spotify_player_py -.-> fw_opencv_python
     gesture_spotify_player_py -.-> fw_mediapipe
+    gesture_spotify_player_py -.-> fw_opencv_python
     gesture_spotify_player_py -.-> fw_pygame
 ```
 ### Module Dependencies
@@ -63,12 +63,12 @@ graph LR
     check_env --> importlib[importlib]
     gesture_spotify_player[gesture_spotify_player]
     gesture_spotify_player --> os[os]
-    gesture_spotify_player --> collections[collections]
-    gesture_spotify_player --> math[math]
-    gesture_spotify_player --> cv2[cv2]
-    gesture_spotify_player --> time[time]
     gesture_spotify_player --> argparse[argparse]
     gesture_spotify_player --> numpy[numpy]
+    gesture_spotify_player --> math[math]
+    gesture_spotify_player --> collections[collections]
+    gesture_spotify_player --> cv2[cv2]
+    gesture_spotify_player --> time[time]
     click check_env href "https://github.com/NITISH-R-G/PalmPlay1/blob/main/check_env.py" "View source code"
     click gesture_spotify_player href "https://github.com/NITISH-R-G/PalmPlay1/blob/main/gesture_spotify_player.py" "View source code"
 ```
